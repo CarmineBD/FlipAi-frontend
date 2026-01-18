@@ -1,0 +1,35 @@
+.aside-container {
+  background-color: rgb(197, 87, 87);
+  width: 360px;
+}
+
+.content-container {
+  width: calc(100% - 360px);
+}
+
+/* Cuando la pantalla es menor a 'lg', el .aside-container estará oculto */
+@media (max-width: 992px) {
+  .content-container {
+    width: 100%;
+  }
+}
+
+.searchBar-container {
+  z-index: 2;
+  position: sticky;
+  top: 56px;
+}
+
+.content {
+  overflow: auto;
+  width: 100%;
+}
+
+.loading-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}

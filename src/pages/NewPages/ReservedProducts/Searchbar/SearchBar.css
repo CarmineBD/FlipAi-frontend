@@ -1,0 +1,9 @@
+/* .expandable-card {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-in-out;
+}
+
+.expandable-card.expanded {
+  max-height: 32px;
+} */

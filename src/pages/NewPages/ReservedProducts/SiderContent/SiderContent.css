@@ -1,0 +1,28 @@
+.filter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.filters-container .filter:not(:last-child) {
+  margin-bottom: 1.5rem;
+}
+
+.filters-container {
+  margin-left: 1rem;
+  margin-right: 1rem;
+}
+
+.filter .filter-label {
+  width: 100%;
+  margin-bottom: 0.25rem;
+}
+
+.filter .filter-field {
+  width: 100%;
+}
+
+.filter .filter-field > .ant-select {
+  width: 100%;
+}

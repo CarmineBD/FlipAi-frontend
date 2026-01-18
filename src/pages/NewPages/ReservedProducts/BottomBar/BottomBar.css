@@ -1,0 +1,11 @@
+.bottom-bar-container {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: rgba(90, 90, 90, 0.445);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  z-index: 1000;
+}
